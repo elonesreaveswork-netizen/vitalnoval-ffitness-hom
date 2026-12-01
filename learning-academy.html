@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#123d31">
+<meta name="description" content="VitalNoval Learning Academy: accessible learning pathways in general education, Human Kinetics, Physical Education and Health Education.">
+<title>Learning Academy | VitalNoval</title>
+<link rel="icon" type="image/svg+xml" href="assets/vitalnoval-logo.svg">
+<style>
+:root{--forest:#123d31;--forest2:#205d47;--lime:#c8ed83;--paper:#f5f4eb;--white:#fff;--ink:#17271f;--muted:#66756c;--line:#dce4d9}
+html[data-theme="dark"]{color-scheme:dark;--paper:#111b17;--white:#1c2923;--ink:#f1f5f1;--muted:#c0ccc4;--line:#3a4b41;--forest2:#a9d6bb}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:85px}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif}a{color:inherit}.wrap{width:min(1100px,calc(100% - 36px));margin:auto}
+header{position:sticky;top:0;z-index:5;background:var(--white);border-bottom:1px solid var(--line)}.nav{min-height:70px;display:flex;align-items:center;justify-content:space-between;gap:14px}.brand{text-decoration:none;color:var(--forest2);font-weight:900;letter-spacing:.08em}.brand small{display:block;font-size:9px;letter-spacing:.13em;color:var(--muted)}.navlinks{display:flex;gap:18px;align-items:center}.navlinks a{text-decoration:none;font-size:13px;font-weight:750}.navlinks a:hover{color:var(--forest2)}.toggle,.menu{border:1px solid var(--line);border-radius:999px;padding:9px 13px;background:var(--white);color:var(--ink);font-weight:800;min-height:42px;cursor:pointer}.menu{display:none}
+.hero{background:var(--forest);color:white;padding:76px 0 68px}.eyebrow,.kicker{font-size:11px;letter-spacing:.18em;text-transform:uppercase;font-weight:900;color:var(--lime)}h1,h2,h3{line-height:1.12;letter-spacing:-.025em}h1{font-size:clamp(40px,6vw,66px);max-width:800px;margin:16px 0}.hero p{max-width:720px;color:#d6e3da;font-size:18px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 18px;border-radius:999px;background:var(--lime);color:#183b2c;text-decoration:none;font-weight:900;margin:10px 8px 0 0;min-height:44px}.btn.alt{background:transparent;color:white;border:1px solid #9db7a6}
+section{padding:65px 0}.intro{max-width:720px;margin-bottom:28px}.intro h2{font-size:clamp(29px,4vw,43px);margin:10px 0}.intro p{color:var(--muted);margin:0}.kicker{color:var(--forest2)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:23px}.card .icon{font-size:27px}.card h3{font-size:19px;margin:10px 0 7px}.card p{font-size:13px;color:var(--muted);margin:0 0 14px}.label{display:inline-block;font-size:10px;letter-spacing:.1em;font-weight:900;color:var(--forest2);background:color-mix(in srgb,var(--lime) 28%,var(--white));border-radius:99px;padding:5px 9px}.band{background:var(--white);border-block:1px solid var(--line)}.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.step{border-top:3px solid var(--lime);background:var(--paper);border-radius:0 0 14px 14px;padding:18px}.step b{font-size:24px;color:var(--forest2)}.step h3{font-size:15px;margin:7px 0}.step p{font-size:12px;color:var(--muted);margin:0}
+.callout{border:1px solid var(--line);background:var(--white);border-radius:20px;padding:26px;display:flex;align-items:center;justify-content:space-between;gap:20px}.callout p{color:var(--muted);margin:7px 0 0}.callout h2{margin:0;font-size:25px}
+footer{background:#0b2b22;color:#fff;padding:28px 0}footer p{color:#c2d3c8;font-size:12px;margin:5px 0}footer a{color:#e2f0e6}
+html[data-theme="dark"] header{background:#17251f}html[data-theme="dark"] .toggle,html[data-theme="dark"] .menu{background:#26372e;color:#f1f5f1;border-color:#62766a}html[data-theme="dark"] .label{color:#e4f6d2;background:#344a38}
+:focus-visible{outline:3px solid #e7b85b;outline-offset:3px}
+@media(max-width:760px){.grid{grid-template-columns:repeat(2,1fr)}.steps{grid-template-columns:repeat(2,1fr)}.navlinks{display:none;position:absolute;top:70px;left:0;right:0;background:var(--white);padding:14px 20px;flex-direction:column;align-items:stretch;border-bottom:1px solid var(--line);max-height:75vh;overflow:auto}.navlinks.open{display:flex}.navlinks a{padding:8px}.menu{display:inline-flex}.callout{display:block}}
+@media(max-width:480px){.grid,.steps{grid-template-columns:1fr}.hero{padding:55px 0}.hero p{font-size:16px}section{padding:50px 0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="vitalnoval-2.0.html">VITALNOVAL<small>LEARNING ACADEMY</small></a>
+<button class="menu" id="menuBtn" aria-expanded="false" aria-controls="navLinks" type="button">☰ Menu</button>
+<nav class="navlinks" id="navLinks" aria-label="Main navigation"><a href="#programmes">Programmes</a><a href="#learning-model">Learning model</a><a href="resources.html">Starter library</a><a href="vitalnoval-2.0.html">VitalNoval 2.0</a></nav>
+<button class="toggle" id="themeToggle" type="button" aria-pressed="false">☾ Dark</button>
+</div></header>
+<main>
+<section class="hero"><div class="wrap">
+<div class="eyebrow">Education without barriers · Knowledge without boundaries</div>
+<h1>Welcome to the VitalNoval Learning Academy.</h1>
+<p>A growing learning environment for children, students, teachers and lifelong learners. Explore general education alongside Human Kinetics, Physical Education and Health Education—where learning is practical, inclusive and connected to everyday life.</p>
+<a class="btn" href="#programmes">Explore learning pathways ↓</a><a class="btn alt" href="vitalnoval-2.0.html">Visit VitalNoval 2.0</a>
+</div></section>
+<section id="programmes"><div class="wrap">
+<div class="intro"><div class="kicker">Learning pathways</div><h2>Different learners. One opportunity to grow.</h2><p>These pathways organise the Academy's learning direction. Lessons and resources can be expanded progressively and reviewed for accuracy, age suitability and curriculum relevance.</p></div>
+<div class="grid">
+<article class="card"><div class="icon">🌱</div><span class="label">EARLY LEARNING</span><h3>Primary learning foundations</h3><p>Build literacy, numeracy, curiosity, healthy habits, movement skills and confidence through age-appropriate learning.</p></article>
+<article class="card"><div class="icon">📘</div><span class="label">SECONDARY LEARNING</span><h3>Secondary school studies</h3><p>Develop subject knowledge, critical thinking, practical skills, responsible decision-making and preparation for further study.</p></article>
+<article class="card"><div class="icon">🎓</div><span class="label">ADVANCED STUDY</span><h3>Higher education pathway</h3><p>Explore deeper academic study, research skills and professional development, with future university ambitions in view.</p></article>
+<article class="card"><div class="icon">🏃</div><span class="label">HUMAN KINETICS</span><h3>Human movement sciences</h3><p>Explore exercise physiology, biomechanics, motor learning, sport psychology, fitness and physical activity.</p><a href="vitalnoval-2.0.html#academy">Explore the subject map →</a></article>
+<article class="card"><div class="icon">❤️</div><span class="label">HEALTH EDUCATION</span><h3>Personal and community health</h3><p>Learn about health literacy, nutrition, hygiene, prevention, wellbeing and informed everyday choices.</p><a href="personal-and-environmental-health.html">Explore health learning →</a></article>
+<article class="card"><div class="icon">🌍</div><span class="label">ENVIRONMENTAL HEALTH</span><h3>Healthy people, healthy places</h3><p>Understand sanitation, safe water, waste management, pollution prevention and healthier environments.</p><a href="personal-and-environmental-health.html">Explore environmental health →</a></article>
+<article class="card"><div class="icon">🩹</div><span class="label">LIFE SKILLS</span><h3>First-aid awareness</h3><p>Build awareness of emergency response, personal safety and the importance of seeking qualified help.</p><a href="emergency-support.html">Visit emergency support →</a></article>
+<article class="card"><div class="icon">👩‍🏫</div><span class="label">TEACHER SUPPORT</span><h3>Teaching and learning resources</h3><p>Support lesson preparation with topic outlines, open resources, discussion prompts and learning activities.</p><a href="resources.html">Open starter library →</a></article>
+<article class="card"><div class="icon">📝</div><span class="label">ASSESSMENT</span><h3>Practice and self-assessment</h3><p>Use knowledge checks and reflective activities to identify learning needs and guide further study.</p><a href="vitalnoval-2.0.html#assessment">Explore learning checks →</a></article>
+</div></div></section>
+<section class="band" id="learning-model"><div class="wrap">
+<div class="intro"><div class="kicker">Our learning model</div><h2>Learning that moves from understanding to practice.</h2><p>The Academy will grow through a clear teaching sequence, with resources reviewed before being presented as authoritative guidance.</p></div>
+<div class="steps">
+<div class="step"><b>01</b><h3>Learn</h3><p>Read or watch clear, structured explanations with suitable references.</p></div>
+<div class="step"><b>02</b><h3>Explore</h3><p>Connect ideas to real-life examples, demonstrations and guided activities.</p></div>
+<div class="step"><b>03</b><h3>Practise</h3><p>Use exercises, worksheets, projects and safe practical learning.</p></div>
+<div class="step"><b>04</b><h3>Reflect</h3><p>Check understanding, identify gaps and decide what to learn next.</p></div>
+</div>
+</div></section>
+<section><div class="wrap"><div class="callout"><div><div class="kicker">Built for everyone</div><h2>Education should expand opportunity, not create barriers.</h2><p>VitalNoval aims to keep its public learning resources accessible, mobile-friendly and useful to learners and educators in different communities.</p></div><a class="btn" href="resources.html">Browse learning resources</a></div>
+<p style="font-size:12px;color:var(--muted);margin-top:18px">Learning notice: VitalNoval provides educational information, not formal school admission, accredited qualifications, medical diagnosis or professional certification. Any future school or university will require the relevant approvals, facilities, qualified staff and regulatory accreditation.</p>
+</div></section>
+</main>
+<footer><div class="wrap"><strong>VITALNOVAL — A HEALTHIER GENERATION, A BETTER WORLD.</strong><p>One Vision. One Mission. Quality education and healthier living for everyone.</p><p><a href="vitalnoval-2.0.html">Return to VitalNoval 2.0</a></p></div></footer>
+<script>
+(function(){
+ const root=document.documentElement,btn=document.getElementById('themeToggle');
+ try{const saved=localStorage.getItem('vitalnoval-theme');if(saved==='dark')root.dataset.theme='dark';}catch(e){}
+ function label(){const dark=root.dataset.theme==='dark';btn.textContent=dark?'☀ Light':'☾ Dark';btn.setAttribute('aria-pressed',String(dark));btn.setAttribute('aria-label',dark?'Switch to light theme':'Switch to dark theme');}
+ label();btn.addEventListener('click',()=>{const next=root.dataset.theme==='dark'?'light':'dark';if(next==='dark')root.dataset.theme='dark';else delete root.dataset.theme;try{localStorage.setItem('vitalnoval-theme',next);}catch(e){}label();});
+ const menu=document.getElementById('menuBtn'),nav=document.getElementById('navLinks');menu.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));});nav.addEventListener('click',e=>{if(e.target.closest('a')){nav.classList.remove('open');menu.setAttribute('aria-expanded','false');}});
+})();
+</script>
+</body></html>
