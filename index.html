@@ -1299,13 +1299,26 @@
     // Theme toggle
     const root = document.documentElement;
     const themeToggle = document.getElementById('theme-toggle');
-    const stored = localStorage.getItem('vn-theme');
-    if (stored) root.setAttribute('data-theme', stored);
+    // Share the same theme preference across all VitalNoval pages.
+    let storedTheme = null;
+    try {
+      storedTheme = localStorage.getItem('vitalnoval-theme') || localStorage.getItem('vn-theme');
+    } catch (error) {
+      // Keep the page usable when browser storage is unavailable.
+    }
+    if (storedTheme === 'dark' || storedTheme === 'light') {
+      root.setAttribute('data-theme', storedTheme);
+    }
     themeToggle.addEventListener('click', () => {
       const next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
       if (next === 'light') root.removeAttribute('data-theme');
       else root.setAttribute('data-theme', 'dark');
-      localStorage.setItem('vn-theme', next === 'light' ? '' : 'dark');
+      try {
+        localStorage.setItem('vitalnoval-theme', next);
+        localStorage.removeItem('vn-theme');
+      } catch (error) {
+        // Theme switching still works for this visit without browser storage.
+      }
     });
 
     // Mobile menu
