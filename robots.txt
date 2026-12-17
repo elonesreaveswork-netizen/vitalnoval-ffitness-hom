@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://elonesreaveswork-netizen.github.io/vitalnoval-ffitness-hom/sitemap.xml
